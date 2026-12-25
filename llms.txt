@@ -1,0 +1,19 @@
+# consent-scopes-edtech-go
+
+> A Go service that gates course delivery on per-learner consent.
+
+## What this repository proves
+
+User outcome: A small, testable policy boundary for learner consent and delivery decisions.
+Use case: consent-gated course delivery
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `auth.consent.check`
+
+Infrai capabilities used: auth.consent.check, auth.consent.grant, auth.consent.list_for_user, auth.consent.revoke
+Runnable entry points: `main.go`
+Verification sources: `course_delivery_test.go`, `consent_client_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
